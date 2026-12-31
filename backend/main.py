@@ -23,13 +23,18 @@ app = FastAPI(
     description="Production-ready REST API with JWT RBAC, GPS geofencing, WebAuthn biometrics, leave, break, payroll, and PDF/Excel/CSV reporting.",
 )
 
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],  # Lock down to exact HTTPS frontend domain in production
+    allow_origins=[
+        "https://magic-salary-book.vercel.app",
+        "http://localhost:5173"
+    ],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
 )
+
 
 app.mount("/uploads", StaticFiles(directory=UPLOAD_DIR), name="uploads")
 
