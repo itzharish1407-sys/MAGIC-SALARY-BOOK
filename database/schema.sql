@@ -1,0 +1,14 @@
+-- Magic Salary Book Reference Schema Overview
+-- Tables are created automatically via SQLAlchemy Base.metadata.create_all()
+-- Supports SQLite (development) and PostgreSQL (production).
+
+-- Core Organization Tables:
+--   branches, office_locations, departments, designations
+-- Identity & Security Tables:
+--   users, employees, biometric_credentials, registered_devices, webauthn_challenges, audit_logs, notifications
+-- Attendance & Time Tables:
+--   attendances (UNIQUE employee_id + attendance_date), breaks, attendance_corrections
+-- Leave & Holiday Tables:
+--   leave_types, leave_balances (UNIQUE employee_id + leave_type_id + year), leave_requests, holidays
+-- Payroll Tables:
+--   salary_structures, payrolls (UNIQUE employee_id + month + year + revision), salary_slips
