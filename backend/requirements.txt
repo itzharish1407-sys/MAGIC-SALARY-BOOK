@@ -8,6 +8,7 @@ python-multipart>=0.0.9
 openpyxl>=3.1.2
 reportlab>=4.1.0
 cryptography>=42.0.0
+psycopg[binary]>=3.2.3
 # For PostgreSQL production deployment, uncomment:
 # psycopg2-binary>=2.9.9
 # For full CBOR/COSE WebAuthn production attestation, install:
